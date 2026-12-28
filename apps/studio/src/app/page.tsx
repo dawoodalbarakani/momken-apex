@@ -5,12 +5,10 @@ import {
   Blocks,
   Box,
   Braces,
-  ChartNoAxesCombined,
   CircleHelp,
   Clock3,
   Command,
   Database,
-  FileCode2,
   FolderKanban,
   Gauge,
   LayoutDashboard,
@@ -22,14 +20,10 @@ import {
 } from 'lucide-react';
 
 const applications = [
-  { name: 'إدارة الموارد البشرية', detail: 'بوابة الموظفين والطلبات', status: 'منشور', pages: 18, updated: 'قبل 12 دقيقة', icon: UsersIcon },
+  { name: 'إدارة الموارد البشرية', detail: 'بوابة الموظفين والطلبات', status: 'منشور', pages: 18, updated: 'قبل 12 دقيقة', icon: FolderKanban },
   { name: 'إدارة الأصول الثابتة', detail: 'الأصول والإهلاك والعهد', status: 'مسودة', pages: 24, updated: 'قبل ساعتين', icon: Box },
   { name: 'المشتريات والمخزون', detail: 'الطلبات والموردون والمستودعات', status: 'منشور', pages: 12, updated: 'أمس', icon: Database },
 ];
-
-function UsersIcon() {
-  return <FolderKanban size={19} />;
-}
 
 const navigation = [
   { label: 'نظرة عامة', icon: LayoutDashboard, active: true },

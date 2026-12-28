@@ -13,7 +13,8 @@
     "baseUrl": "./",
     "incremental": true,
     "skipLibCheck": true,
-    "noEmit": false
+    "noEmit": false,
+    "verbatimModuleSyntax": false
   },
   "include": [
     "src/**/*.ts"
