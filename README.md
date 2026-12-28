@@ -29,7 +29,7 @@ This repository is in its foundation phase. The roadmap targets broad functional
 - **Contracts:** versioned JSON schemas for applications, pages, components, actions, data sources and workflows.
 - **Quality:** unit, integration, contract, accessibility, security and Playwright end-to-end tests.
 
-See [Product Requirements](docs/PRD.md), [Architecture](docs/ARCHITECTURE.md), [Roadmap](docs/ROADMAP.md) and [Security](docs/SECURITY.md).
+See [Product Requirements](docs/PRD.md), [Architecture](docs/ARCHITECTURE.md), [Roadmap](docs/ROADMAP.md), [Capability Matrix](docs/APEX-CAPABILITY-MATRIX.md) and [Security](docs/SECURITY.md).
 
 ## Development principles
 
