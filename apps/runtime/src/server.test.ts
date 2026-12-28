@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it } from 'vitest';
-import { buildRuntimeServer } from './server';
+import { buildRuntimeServer } from './server.js';
 
 const servers: ReturnType<typeof buildRuntimeServer>[] = [];
 
